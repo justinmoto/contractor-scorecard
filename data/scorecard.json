@@ -1,0 +1,160 @@
+{
+  "weeks": [
+    {
+      "id": "2026-05-12",
+      "label": "Week of May 12, 2026",
+      "monthKey": "2026-05",
+      "rows": [
+        {
+          "iconKey": "revenue",
+          "title": "Weekly revenue",
+          "actual": "$42,000",
+          "actualRaw": 42000,
+          "targetRaw": 50000,
+          "target": "$50,000",
+          "recommendation": "Revenue is below target by $8,000. Close open estimates and bill completed work before taking on more volume."
+        },
+        {
+          "iconKey": "grossProfit",
+          "title": "Gross profit",
+          "actual": "28%",
+          "actualRaw": 28,
+          "targetRaw": 35,
+          "target": "35%",
+          "recommendation": "Gross profit is below target by 7%. Review labor hours, material costs, and estimate accuracy before taking on more work."
+        },
+        {
+          "iconKey": "cash",
+          "title": "Cash balance",
+          "actual": "$18,500",
+          "actualRaw": 18500,
+          "targetRaw": 25000,
+          "target": "$25,000",
+          "recommendation": "Cash is below target by $6,500. Tighten collections, take deposits on new work, and time material buys to cash coming in."
+        },
+        {
+          "iconKey": "leads",
+          "title": "Leads",
+          "actual": "14",
+          "actualRaw": 14,
+          "targetRaw": 20,
+          "target": "20",
+          "recommendation": "Leads are below target by 6. Ask for referrals on every job and reply to new inquiries within one business day."
+        },
+        {
+          "iconKey": "jobsSold",
+          "title": "Jobs sold",
+          "actual": "3",
+          "actualRaw": 3,
+          "targetRaw": 5,
+          "target": "5",
+          "recommendation": "Jobs sold are below target by 2. Follow up on pending quotes and clear obstacles so customers can say yes this week."
+        }
+      ]
+    },
+    {
+      "id": "2026-05-05",
+      "label": "Week of May 5, 2026",
+      "monthKey": "2026-05",
+      "rows": [
+        {
+          "iconKey": "revenue",
+          "title": "Weekly revenue",
+          "actual": "$52,000",
+          "actualRaw": 52000,
+          "targetRaw": 50000,
+          "target": "$50,000",
+          "recommendation": "Revenue is above target. Keep proposals tight and deposits consistent so next week doesn't slip."
+        },
+        {
+          "iconKey": "grossProfit",
+          "title": "Gross profit",
+          "actual": "36%",
+          "actualRaw": 36,
+          "targetRaw": 35,
+          "target": "35%",
+          "recommendation": "Gross profit is on target. Carry labor and material assumptions into the next estimates unchanged unless costs move."
+        },
+        {
+          "iconKey": "cash",
+          "title": "Cash balance",
+          "actual": "$22,000",
+          "actualRaw": 22000,
+          "targetRaw": 25000,
+          "target": "$25,000",
+          "recommendation": "Cash is still short of the cushion. Pull forward one progress bill and watch vendor due dates this week."
+        },
+        {
+          "iconKey": "leads",
+          "title": "Leads",
+          "actual": "22",
+          "actualRaw": 22,
+          "targetRaw": 20,
+          "target": "20",
+          "recommendation": "Leads are above target. Qualify quickly so the crew spends time on closable work only."
+        },
+        {
+          "iconKey": "jobsSold",
+          "title": "Jobs sold",
+          "actual": "4",
+          "actualRaw": 4,
+          "targetRaw": 5,
+          "target": "5",
+          "recommendation": "Jobs sold are one below target. One more signed job this week closes the gap. Prioritize warm quotes first."
+        }
+      ]
+    },
+    {
+      "id": "2026-04-28",
+      "label": "Week of April 28, 2026",
+      "monthKey": "2026-04",
+      "rows": [
+        {
+          "iconKey": "revenue",
+          "title": "Weekly revenue",
+          "actual": "$55,000",
+          "actualRaw": 55000,
+          "targetRaw": 50000,
+          "target": "$50,000",
+          "recommendation": "Revenue beat target. Protect capacity. Only take work that fits crew and margin rules."
+        },
+        {
+          "iconKey": "grossProfit",
+          "title": "Gross profit",
+          "actual": "38%",
+          "actualRaw": 38,
+          "targetRaw": 35,
+          "target": "35%",
+          "recommendation": "Margin is strong. Document what went right on the last few jobs and repeat it on bids going out."
+        },
+        {
+          "iconKey": "cash",
+          "title": "Cash balance",
+          "actual": "$26,000",
+          "actualRaw": 26000,
+          "targetRaw": 25000,
+          "target": "$25,000",
+          "recommendation": "Cash is above target. Keep billing rhythm; park extra in a simple ops reserve for slow weeks."
+        },
+        {
+          "iconKey": "leads",
+          "title": "Leads",
+          "actual": "24",
+          "actualRaw": 24,
+          "targetRaw": 20,
+          "target": "20",
+          "recommendation": "Pipeline is healthy. Shorten response time on new leads to stay ahead when volume dips."
+        },
+        {
+          "iconKey": "jobsSold",
+          "title": "Jobs sold",
+          "actual": "6",
+          "actualRaw": 6,
+          "targetRaw": 5,
+          "target": "5",
+          "recommendation": "Sold jobs beat target. Confirm start dates and materials so delivery stays as clean as sales."
+        }
+      ]
+    }
+  ]
+}
